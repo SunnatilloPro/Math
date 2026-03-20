@@ -102,19 +102,7 @@ export const ImageUploader: React.FC<ImageUploaderProps> = ({ onImageSelect }) =
           JPG, PNG, WEBP
         </p>
       </div>
-
-      <button 
-        onClick={(e) => {
-          e.stopPropagation();
-          cameraInputRef.current?.click();
-        }}
-        className="w-full flex items-center justify-center gap-2 sm:gap-3 bg-white border-2 border-slate-200 py-3 sm:py-4 rounded-2xl text-sm sm:text-base font-semibold text-slate-700 hover:bg-slate-50 hover:border-indigo-400 hover:text-indigo-600 transition-all shadow-sm active:scale-[0.99]"
-      >
-        <div className="p-1.5 sm:p-2 bg-indigo-50 rounded-lg text-indigo-600">
-          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" className="sm:w-6 sm:h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
-        </div>
-        Kameradan rasmga olish
-      </button>
+      
     </div>
   );
 };
